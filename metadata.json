@@ -1,0 +1,7 @@
+{
+  "name": "London Day Planner",
+  "description": "An AI-powered intelligent itinerary planner for London, capable of organizing days based on natural language inputs, travel times, and weather context.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
